@@ -3,11 +3,7 @@
 ## Project Overview
 
 A collection of custom scripts for [Boop](https://github.com/IvanMathy/Boop), a macOS scratchpad that runs small text
-transformations on the clipboard buffer. Currently one script: `bin/library-sort.js`, which sorts lines
-alphabetically while ignoring a leading "The" in the sort key.
-
-Three tracked files (`LICENSE`, `README.md`, `bin/library-sort.js`). No build system, no `package.json`, no
-dependencies, no CI.
+transformations on the clipboard buffer. There is no build system, dependencies, or CI.
 
 ## The constraints that matter
 
@@ -29,7 +25,7 @@ Boop scripts are not Node modules, and the usual JavaScript reflexes will break 
 There is no build, test, or lint tooling. The only check available is a syntax check:
 
 ```bash
-node --check bin/library-sort.js
+node --check bin/<script>.js
 ```
 
 Verifying behavior means either running the script in Boop, or writing a throwaway harness that `eval`s the file
